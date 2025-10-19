@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Complete Website</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="/contact.css" />
+  </head>
+  <body>
+    <div class="top-bar">
+      <div class="left">
+        <span>Follow Us:</span>
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-twitter"></i>
+      </div>
+      <div class="right"><span> Call Us:</span> +001-234-9878</div>
+    </div>
+
+    <header>
+      <div class="logo">
+        <div class="bi bi-heart-fill text-warning fs-1 me-2">
+          <i class="fa-solid fa-leaf"></i>
+          <span class="logo-yellow">CHOCO </span>
+          <span class="logo-green">CHOCO</span>
+        </div>
+      </div>
+
+      <div class="search-box">
+        <input type="text" placeholder="Search Here..." />
+        <button><i class="fa-solid fa-magnifying-glass"></i></button>
+      </div>
+    </header>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Category</a>
+      <a href="#">Product</a>
+      <a href="#">Deal</a>
+      <a href="#">Contact</a>
+      <div class="d-flex justify-content-end">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <i class="fa-solid fa-heart"></i>
+        <i class="fa-solid fa-user"></i>
+      </div>
+    </nav>
+    <section class="hero-section container mt-4">
+      <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#heroCarousel"
+            data-bs-slide-to="0"
+            class="active"
+            aria-current="true"
+            aria-label="Slide 1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#heroCarousel"
+            data-bs-slide-to="1"
+            aria-label="Slide 2"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#heroCarousel"
+            data-bs-slide-to="2"
+            aria-label="Slide 3"
+          ></button>
+        </div>
+
+        <div class="carousel-inner">
+          <div class="carousel-item active" data-bs-interval="5000">
+            <div class="hero-slide-content">
+              <div class="row align-items-center">
+                <div class="col-md-6 hero-text">
+                  <p class="hero-subtitle">Upto 15% Off</p>
+                  <h1 class="hero-title">Plant Big Sale Special Offer</h1>
+                  <a href="#" class="btn btn-success btn-hero">Shop Now</a>
+                </div>
+                <div class="col-md-6 hero-image">
+                  <img
+                    src="https://phuthuy44.github.io/Plant-Selling-Ecommerce-Webiste/images/product1.jpg"
+                    class="d-block w-100"
+                    alt="Plant Sale"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item" data-bs-interval="5000">
+            <div class="hero-slide-content">
+              <div class="row align-items-center">
+                <div class="col-md-6 hero-text">
+                  <p class="hero-subtitle">New Arrivals</p>
+                  <h1 class="hero-title">Check Our New Office Plants</h1>
+                  <a href="#" class="btn btn-success btn-hero">Shop Now</a>
+                </div>
+                <div class="col-md-6 hero-image">
+                  <img
+                    src="https://phuthuy44.github.io/Plant-Selling-Ecommerce-Webiste/images/product3.jpg"
+                    class="d-block w-100"
+                    alt="New Plants"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item" data-bs-interval="5000">
+            <div class="hero-slide-content">
+              <div class="row align-items-center">
+                <div class="col-md-6 hero-text">
+                  <p class="hero-subtitle">Best Sellers</p>
+                  <h1 class="hero-title">Beautify Your Home</h1>
+                  <a href="#" class="btn btn-success btn-hero">Shop Now</a>
+                </div>
+                <div class="col-md-6 hero-image">
+                  <img
+                    src="https://phuthuy44.github.io/Plant-Selling-Ecommerce-Webiste/images/product5.jpg"
+                    class="d-block w-100"
+                    alt="Best Sellers"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#heroCarousel"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#heroCarousel"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="sub-banners container mt-4 mb-4">
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <div class="sub-banner-box">
+            <div class="row align-items-center">
+              <div class="col-6 sub-banner-text">
+                <p>New Arrivals</p>
+                <h3>House Plants</h3>
+                <a href="#" class="btn btn-success btn-subbanner">Shop Now</a>
+              </div>
+              <div class="col-6 sub-banner-image">
+                <img
+                  src="https://phuthuy44.github.io/Plant-Selling-Ecommerce-Webiste/images/product2.jpg"
+                  alt="House Plants"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 mb-3">
+          <div class="sub-banner-box">
+            <div class="row align-items-center">
+              <div class="col-6 sub-banner-text">
+                <p>New Arrivals</p>
+                <h3>Office Plants</h3>
+                <a href="#" class="btn btn-success btn-subbanner">Shop Now</a>
+              </div>
+              <div class="col-6 sub-banner-image">
+                <img
+                  src="https://phuthuy44.github.io/Plant-Selling-Ecommerce-Webiste/images/product4.jpg"
+                  alt="Office Plants"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="deal">
+      <h1 class="heading">Deal Of The Day</h1>
+      <div class="day">
+        <div class="count">
+          <h1 class="title">Don't Miss The Deal</h1>
+          <p>
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+            Recusandae<br />
+            rem eligendi repudiandae pariatur. Aut, esse molestias laborum sunt
+            <br />
+            repellat officiis aspernatur consequatur nemo! Veritatis, ex<br />
+            architecto! Eligendi, iste nulla.
+          </p>
+          <div class="countdown">
+            <div class="box">
+              <h3 class="da"></h3>
+              <span>Day</span>
+            </div>
+            <div class="box">
+              <h3 class="hour"></h3>
+              <span>Hour</span>
+            </div>
+            <div class="box">
+              <h3 class="minute"></h3>
+              <span>Minute</span>
+            </div>
+            <div class="box">
+              <h3 class="second"></h3>
+              <span>Second</span>
+            </div>
+          </div>
+          <a href="#" class="btn">check out deal</a>
+        </div>
+        <div class="img">
+          <img 
+            src="https://phuthuy44.github.io/Plant-Selling-Ecommerce-Webiste/images/deal-img.jpg" 
+            alt="Deal Image" />
+        </div>
+      </div>
+    </section>
+
+    <div class="container mt-5">
+      <div class="row">
+        <h1 class="heading"><strong>New Products</strong></h1>
+
+        <div class="col-12 col-lg-3 col-md-4 text-center p-3 product-card">
+          <div class="discount">-10%</div>
+          <div class="content">
+            <i class="fa-solid fa-heart"></i><br />
+            <i class="fa-solid fa-share"></i><br />
+            <i class="fa-solid fa-eye"></i>
+          </div>
+          <img
+            class="w-100"
+            src="https://phuthuy44.github.io/Plant-Selling-Ecommerce-Webiste/images/product1.jpg"
+          />
+          <h1>Latest Plants</h1>
+          <div class="parent">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <br />
+          <label for="number1">Quantify:</label>
+          <input id="number1" type="number" placeholder="1" min="1" max="100" />
+          <br />
+          <p><strong>$14.70</strong> <s>$18.99</s></p>
+          <button class="btn btn-success">Add To Cart</button>
+        </div>
+
+        <div class="col-12 col-lg-3 col-md-4 text-center p-3 product-card">
+          <div class="discount">-10%</div>
+          <div class="content">
+            <i class="fa-solid fa-heart"></i><br />
+            <i class="fa-solid fa-share"></i><br />
+            <i class="fa-solid fa-eye"></i>
+          </div>
+          <img
+            class="w-100"
+            src="https://phuthuy44.github.io/Plant-Selling-Ecommerce-Webiste/images/product2.jpg"
+          />
+          <h1>Latest Plants</h1>
+          <div class="parent">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <br />
+          <label for="number2">Quantify:</label>
+          <input id="number2" type="number" placeholder="1" min="1" max="100" />
+          <br />
+          <p><strong>$14.70</strong> <s>$18.99</s></p>
+          <button class="btn btn-success">Add To Cart</button>
+        </div>
+
+        <div class="col-12 col-lg-3 col-md-4 text-center p-3 product-card">
+          <div class="discount">-10%</div>
+          <div class="content">
+            <i class="fa-solid fa-heart"></i><br />
+            <i class="fa-solid fa-share"></i><br />
+            <i class="fa-solid fa-eye"></i>
+          </div>
+          <img
+            class="w-100"
+            src="https://phuthuy44.github.io/Plant-Selling-Ecommerce-Webiste/images/product3.jpg"
+          />
+          <h1>Latest Plants</h1>
+          <div class="parent">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <br />
+          <label for="number3">Quantify:</label>
+          <input id="number3" type="number" placeholder="1" min="1" max="100" />
+          <br />
+          <p><strong>$14.70</strong> <s>$18.99</s></p>
+          <button class="btn btn-success">Add To Cart</button>
+        </div>
+
+        <div class="col-12 col-lg-3 col-md-4 text-center p-3 product-card">
+          <div class="discount">-10%</div>
+          <div class="content">
+            <i class="fa-solid fa-heart"></i><br />
+            <i class="fa-solid fa-share"></i><br />
+            <i class="fa-solid fa-eye"></i>
+          </div>
+          <img
+            class="w-100"
+            src="https://phuthuy44.github.io/Plant-Selling-Ecommerce-Webiste/images/product4.jpg"
+          />
+          <h1>Latest Plants</h1>
+          <div class="parent">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <br />
+          <label for="number4">Quantify:</label>
+          <input id="number4" type="number" placeholder="1" min="1" max="100" />
+          <br />
+          <p><strong>$14.70</strong> <s>$18.99</s></p>
+          <button class="btn btn-success">Add To Cart</button>
+        </div>
+
+        <div class="col-12 col-lg-3 col-md-4 text-center p-3 product-card">
+          <div class="discount">-10%</div>
+          <div class="content">
+            <i class="fa-solid fa-heart"></i><br />
+            <i class="fa-solid fa-share"></i><br />
+            <i class="fa-solid fa-eye"></i>
+          </div>
+          <img
+            class="w-100"
+            src="https://phuthuy44.github.io/Plant-Selling-Ecommerce-Webiste/images/product5.jpg"
+          />
+          <h1>Latest Plants</h1>
+          <div class="parent">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <br />
+          <label for="number5">Quantify:</label>
+          <input id="number5" type="number" placeholder="1" min="1" max="100" />
+          <br />
+          <p><strong>$14.70</strong> <s>$18.99</s></p>
+          <button class="btn btn-success">Add To Cart</button>
+        </div>
+
+        <div class="col-12 col-lg-3 col-md-4 text-center p-3 product-card">
+          <div class="discount">-10%</div>
+          <div class="content">
+            <i class="fa-solid fa-heart"></i><br />
+            <i class="fa-solid fa-share"></i><br />
+            <i class="fa-solid fa-eye"></i>
+          </div>
+          <img
+            class="w-100"
+            src="https://phuthuy44.github.io/Plant-Selling-Ecommerce-Webiste/images/product6.jpg"
+          />
+          <h1>Latest Plants</h1>
+          <div class="parent">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <br />
+          <label for="number6">Quantify:</label>
+          <input id="number6" type="number" placeholder="1" min="1" max="100" />
+          <br />
+          <p><strong>$14.70</strong> <s>$18.99</s></p>
+          <button class="btn btn-success">Add To Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <section class="features-section container mt-5 mb-5">
+      <div class="row">
+        <div class="col-md-6 col-lg-3 mb-3">
+          <div
+            class="feature-box d-flex align-items-center p-3 shadow-sm rounded"
+          >
+            <i class="fas fa-shipping-fast fa-2x text-success me-3"></i>
+            <div>
+              <strong>Free Shipping</strong>
+              <p class="text-muted mb-0">Free Shipping On Order</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 mb-3">
+          <div
+            class="feature-box d-flex align-items-center p-3 shadow-sm rounded"
+          >
+            <i class="fas fa-undo-alt fa-2x text-success me-3"></i>
+            <div>
+              <strong>100% Money Back</strong>
+              <p class="text-muted mb-0">You've 30 Days To Return</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 mb-3">
+          <div
+            class="feature-box d-flex align-items-center p-3 shadow-sm rounded"
+          >
+            <i class="fas fa-credit-card fa-2x text-success me-3"></i>
+            <div>
+              <strong>Payment Secure</strong>
+              <p class="text-muted mb-0">100% Secure Payment</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 mb-3">
+          <div
+            class="feature-box d-flex align-items-center p-3 shadow-sm rounded"
+          >
+            <i class="fas fa-headset fa-2x text-success me-3"></i>
+            <div>
+              <strong>Support 24/7</strong>
+              <p class="text-muted mb-0">Contact Us Any Times</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="information">
+      <h1 class="heading">Get In Touch</h1>
+      <div class="day">
+        <iframe
+          class="map"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d387190.2798821422!2d-74.25986792621451!3d40.69767006889394!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2seg!4v1672288344555!5m2!1sen!2seg"
+          width="650"
+          height="600"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+
+        <div class="contact-form-container">
+          <form class="p-3 shadow rounded bg-light h-100">
+            <div class="mb-3">
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Name"
+                required
+              />
+            </div>
+            <div class="mb-3">
+              <input
+                type="email"
+                class="form-control"
+                placeholder="Email"
+                required
+              />
+            </div>
+            <div class="mb-3">
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Number"
+                required
+              />
+            </div>
+            <div class="mb-3">
+              <textarea
+                class="form-control"
+                rows="4"
+                placeholder="Message"
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn w-100">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <div class="footer pt-5 pb-5 text-center text-md-start">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6 col-lg-3 mb-4">
+            <h5 class="text-light">About Us</h5>
+            <p class="text-white-50">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam,
+              dicta.
+            </p>
+          </div>
+          <div class="col-md-6 col-lg-3 mb-4">
+            <h5 class="text-light">Branch Locations</h5>
+            <ul class="list-unstyled lh-lg">
+              <li class="text-white-50">India</li>
+              <li class="text-white-50">USA</li>
+              <li class="text-white-50">Japan</li>
+              <li class="text-white-50">France</li>
+            </ul>
+          </div>
+          <div class="col-md-6 col-lg-3 mb-4">
+            <h5 class="text-light">Quick Links</h5>
+            <ul class="list-unstyled lh-lg">
+              <li class="text-white-50">Home</li>
+              <li class="text-white-50">Category</li>
+              <li class="text-white-50">Product</li>
+              <li class="text-white-50">Contact</li>
+            </ul>
+          </div>
+          <div class="col-md-6 col-lg-3 mb-4">
+            <h5 class="text-light">Follow Us</h5>
+            <ul class="list-unstyled lh-lg">
+              <li class="text-white-50">Facebook</li>
+              <li class="text-white-50">Twitter</li>
+              <li class="text-white-50">Instagram</li>
+              <li class="text-white-50">LinkedIn</li>
+            </ul>
+          </div>
+        </div>
+        <p class="mt-4 mb-0 text-center text-white-50">
+          Created by <span style="color: yellow">PV</span> | All Rights Reserved
+        </p>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+      // 1. حدد تاريخ انتهاء العرض المستقبلي
+      let countDownDate = new Date("Dec 31, 2025 23:59:59").getTime();
+
+      // 2. قم بتحديث العداد كل ثانية
+      let x = setInterval(function () {
+        // احصل على تاريخ ووقت اليوم
+        let now = new Date().getTime();
+
+        // أوجد المسافة (الفرق) بين الآن وتاريخ العد التنازلي
+        let distance = countDownDate - now;
+
+        // 3. حسابات الوقت للأيام والساعات والدقائق والثواني
+        let days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        let hours = Math.floor(
+          (distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)
+        );
+        let minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        let seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+        // 4. عرض النتيجة في العناصر المخصصة لها
+        document.querySelector(".da").innerHTML = days;
+        document.querySelector(".hour").innerHTML = hours;
+        document.querySelector(".minute").innerHTML = minutes;
+        document.querySelector(".second").innerHTML = seconds;
+
+        // 5. هذا هو الجزء الأهم: إذا انتهى العد التنازلي
+        if (distance < 0) {
+          clearInterval(x); // أوقف العداد
+          // اعرض رسالة أو اجعل الأرقام أصفارًا
+          document.querySelector(".title").innerHTML = "The Deal Has Expired!";
+          document.querySelector(".da").innerHTML = "0";
+          document.querySelector(".hour").innerHTML = "0";
+          document.querySelector(".minute").innerHTML = "0";
+          document.querySelector(".second").innerHTML = "0";
+        }
+      }, 1000);
+    </script>
+  </body>
+</html>

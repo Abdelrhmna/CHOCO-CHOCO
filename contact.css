@@ -1,0 +1,302 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+.top-bar {
+  background-color: #115c1b;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 50px;
+  font-size: 14px;
+}
+.top-bar .left i {
+  margin-left: 10px;
+  cursor: pointer;
+}
+.top-bar .right {
+  color: #d4ffd3;
+}
+header {
+  background: #115c1b;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+}
+.logo {
+  background-color: #115c1b;
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+}
+.logo-yellow {
+  color: #ffee00;
+}
+.logo-green {
+  color: #c4ffb1;
+}
+.search-box {
+  display: flex;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 5px;
+  overflow: hidden;
+}
+.search-box input {
+  border: none;
+  outline: none;
+  padding: 8px 10px;
+  width: 200px;
+  background: transparent;
+  color: white;
+}
+.search-box input::placeholder {
+  color: #e0e0e0;
+}
+.search-box button {
+  border: none;
+  background: transparent;
+  color: white;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+.search-box button:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+nav a {
+  text-decoration: none;
+  color: #333;
+  margin: 0 15px;
+  font-weight: 500;
+}
+nav a:hover {
+  color: #207c2d;
+}
+.heading {
+  font-size: 3rem;
+  color: green;
+  padding-left: 1rem;
+  margin-top: 1rem;
+  margin-bottom: 3rem;
+  border-left: 0.4rem solid green;
+}
+section {
+  padding: 5rem 9%;
+}
+.deal .day {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  align-items: center;
+  padding: 1rem;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+}
+.deal .day .count {
+  flex: 1 1 300px;
+  padding: 1rem;
+}
+.deal .day .img {
+  flex: 1 1 300px;
+}
+.deal .day .img img {
+  width: 100%;
+}
+.deal .day .count .title {
+  font-size: 3rem;
+}
+.deal .day .count p {
+  font-size: 1rem;
+  padding: 1rem 0;
+  color: #666;
+  font-family: Roboto, sans-serif;
+}
+.deal .day .count .countdown {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1rem 0;
+}
+.deal .day .count .countdown .box {
+  width: 7rem;
+  text-align: center;
+  border: 0.1rem solid rgba(138, 138, 138, 0.3);
+}
+.deal .day .count .countdown .box h3 {
+  color: #333;
+  font-size: 2.5rem;
+}
+.deal .day .count .countdown .box span {
+  font-size: 1.4rem;
+  color: white;
+  padding: 0.5rem;
+  display: block;
+  background: #666;
+}
+.btn {
+  font-size: 1.3rem;
+  color: white;
+  border-radius: 0.1rem;
+  padding: 0.7rem 3rem;
+  margin-top: 1rem;
+  background-color: green;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+.btn:hover {
+  background-color: black;
+}
+.btn-success {
+  padding: 10px 120px;
+}
+.product-card {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+.product-card:hover {
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+}
+.discount {
+  background-color: rgb(180, 245, 180);
+  color: green;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.9em;
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  z-index: 10;
+}
+.content {
+  position: absolute;
+  top: 4rem;
+  right: 1.5rem;
+  z-index: 9;
+  transform: translateY(-200px);
+  transition: transform 0.4s ease-in-out;
+}
+.product-card:hover .content {
+  transform: translateY(0);
+}
+.content i {
+  color: green;
+  background-color: #fff;
+  border: 1px solid #eee;
+  border-radius: 50%;
+  padding: 8px;
+  margin-bottom: 5px;
+  display: block;
+}
+.content i:hover {
+  color: red;
+  background-color: #f0f0f0;
+}
+.parent i {
+  color: gold;
+}
+strong {
+  color: green;
+}
+s {
+  color: gray;
+}
+.feature-box {
+  background: #ffffff;
+  border: 1px solid #eeeeee;
+}
+.feature-box strong {
+  font-size: 1.1rem;
+  color: #333;
+}
+.feature-box p {
+  font-size: 0.9rem;
+  margin-bottom: 0;
+}
+.information .day {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding: 1rem;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+}
+.information .day .map {
+  flex: 1 1 400px;
+  height: auto;
+}
+.information .day .contact-form-container {
+  flex: 1 1 400px;
+}
+.footer {
+  background-color: #007300;
+}
+.hero-section .carousel-item {
+  height: 450px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+}
+.hero-slide-content {
+  height: 100%;
+  padding: 0 5%;
+}
+.hero-slide-content .row {
+  height: 100%;
+}
+.hero-text {
+  padding-left: 5%;
+}
+.hero-subtitle {
+  color: green;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+.hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #222;
+}
+.hero-image img {
+  height: 450px;
+  width: 100%;
+  object-fit: contain;
+}
+.btn-hero {
+  padding: 0.5rem 1.5rem !important;
+  font-size: 1rem;
+}
+.hero-section .carousel-indicators button {
+  background-color: #007300;
+}
+.hero-section .carousel-control-prev-icon,
+.hero-section .carousel-control-next-icon {
+  background-color: #007300;
+  border-radius: 50%;
+  padding: 1rem;
+}
+.sub-banner-box {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid #eee;
+}
+.sub-banner-text p {
+  color: #666;
+  margin-bottom: 0.25rem;
+}
+.sub-banner-text h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #222;
+}
+.sub-banner-image img {
+  width: 100%;
+  height: 170px;
+  object-fit: contain;
+}
+.btn-subbanner {
+  padding: 0.4rem 1rem !important;
+  font-size: 0.9rem;
+}
